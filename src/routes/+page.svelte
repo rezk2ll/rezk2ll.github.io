@@ -244,6 +244,19 @@
 					>
 				</a>
 				<a
+					href="https://zeroflag.ferjani.dev/"
+					data-umami-event="open-zeroflag"
+					data-umami-event-from="sidebar"
+					class="group col-span-2 rounded-lg border border-amber-500/20 bg-amber-500/5 px-3 py-2.5 transition-colors hover:border-amber-400/40 hover:bg-amber-500/10"
+				>
+					<span class="flex items-center gap-1 text-sm font-medium text-amber-300"
+						>ZeroFlag <span aria-hidden="true" class="text-amber-400/60">↗</span></span
+					>
+					<span class="mt-0.5 block text-xs text-zinc-500 group-hover:text-zinc-400"
+						>Learn reverse engineering by cracking programs</span
+					>
+				</a>
+				<a
 					href="https://projects.ferjani.dev/"
 					data-umami-event="open-projects"
 					data-umami-event-from="sidebar"
