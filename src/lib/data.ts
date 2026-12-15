@@ -130,6 +130,14 @@ export const projects: Project[] = [
 		repo: 'https://github.com/rezk2ll/dojo'
 	},
 	{
+		name: 'ZeroFlag',
+		description:
+			'A reverse engineering course you learn by cracking programs written for it: 59 missions from the first byte to a kernel driver, with 64-bit Windows practice targets and their source. An x64 debugger and a hex editor run in the page, so the first two acts need nothing installed.',
+		tech: ['React', 'TypeScript', 'WebAssembly', 'C'],
+		url: 'https://zeroflag.ferjani.dev',
+		repo: 'https://github.com/rezk2ll/zeroflag'
+	},
+	{
 		name: 'Claude Agents Indicator',
 		description:
 			'Shows which Claude Code session is waiting on you, from the Linux panel: a Wingpanel indicator for elementary OS, a tray app for KDE, GNOME and Xfce, and a waybar module. Packaged for Ubuntu, Debian, Fedora and Arch.',
