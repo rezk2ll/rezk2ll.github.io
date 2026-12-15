@@ -117,8 +117,8 @@
 		>[ {theme === 'dark' ? '* light' : 'o dark'} ]</button
 	>
 
-	<section class="relative z-10 flex h-[100svh] min-h-[560px] flex-col items-center px-4">
-		<div class="mt-[24svh] w-full text-center">
+	<section class="relative z-10 px-4 pt-24 pb-6 md:pt-28">
+		<div class="w-full text-center">
 			<h1 bind:this={titleEl} class="title">projects</h1>
 			<p class="tagline mt-6 text-sm md:text-base">
 				<span class="accent">&gt;</span>
@@ -129,14 +129,9 @@
 			</p>
 			<p class="muted mt-3 text-xs">click the water</p>
 		</div>
-		<button
-			onclick={() => document.getElementById('list')?.scrollIntoView({ behavior: 'smooth' })}
-			class="dive btn absolute bottom-8 left-1/2 -translate-x-1/2"
-			aria-label="Scroll to projects">[ v ]</button
-		>
 	</section>
 
-	<main id="list" class="relative z-10 mx-auto max-w-6xl scroll-mt-6 px-4 pb-24 md:px-10">
+	<main class="relative z-10 mx-auto max-w-6xl px-4 pb-24 md:px-10">
 		{#each showcase as group, g (group.title)}
 			<section class="mt-16 first:mt-4">
 				<h2 class="heading">
@@ -285,7 +280,7 @@
 
 	.title {
 		font-family: 'JetBrains Mono Variable', ui-monospace, Menlo, monospace;
-		font-size: clamp(3.4rem, 17vw, 13rem);
+		font-size: clamp(3rem, 12vw, 10rem);
 		font-weight: 800;
 		line-height: 1;
 		letter-spacing: -0.06em;
@@ -331,15 +326,6 @@
 	}
 	.btn:hover {
 		color: var(--accent);
-	}
-
-	.dive {
-		animation: dive 2.4s ease-in-out infinite;
-	}
-	@keyframes dive {
-		50% {
-			transform: translate(-50%, 6px);
-		}
 	}
 
 	.heading {
@@ -446,7 +432,6 @@
 	}
 
 	@media (prefers-reduced-motion: reduce) {
-		.dive,
 		.cursor {
 			animation: none;
 		}
