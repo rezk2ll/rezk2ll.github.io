@@ -115,6 +115,14 @@ export type Project = {
 
 export const projects: Project[] = [
 	{
+		name: 'Blood OS',
+		description:
+			'A desktop operating system written from scratch in Blood, from the boot sector to the web browser. It starts as a liquid that spells its name and opens into an artery, and both run live on its page through WebAssembly.',
+		tech: ['Blood', 'x86-64', 'WebAssembly', 'QEMU'],
+		url: 'https://ferjani.dev/blood-os',
+		repo: 'https://github.com/rezk2ll/blood-os'
+	},
+	{
 		name: 'Vitre OS',
 		description:
 			'A 64-bit operating system in pure x86-64 assembly that rewrites itself while it runs: edit a kernel function in its own editor and it is patched in live, with rollback if it crashes. Desktop, sound, video, TCP/IP, TLS 1.3 and a web browser, and not one line of C.',
