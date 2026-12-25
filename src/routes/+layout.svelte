@@ -7,7 +7,9 @@
 	let { children } = $props();
 
 	const ambient = $derived(
-		!page.url.pathname.startsWith('/projects') && !page.url.hostname.startsWith('projects.')
+		!page.url.pathname.startsWith('/projects') &&
+			!page.url.pathname.startsWith('/blood-os') &&
+			!page.url.hostname.startsWith('projects.')
 	);
 
 	let canvas: HTMLCanvasElement;

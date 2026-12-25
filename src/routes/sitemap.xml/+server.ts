@@ -1,6 +1,6 @@
 export const prerender = true;
 
-const pages = ['/', '/resume'];
+const pages = ['/', '/resume', '/blood-os'];
 
 export function GET() {
 	const urls = pages.map((p) => `<url><loc>https://ferjani.dev${p}</loc></url>`).join('');
