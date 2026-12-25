@@ -1,0 +1,70 @@
+@font-face {
+	font-family: 'Blood Heavy';
+	src: url('/blood/anton.woff2') format('woff2');
+	font-display: swap;
+}
+@font-face {
+	font-family: 'Blood Mono';
+	src: url('/blood/openmono.woff2') format('woff2');
+	font-display: swap;
+}
+@font-face {
+	font-family: 'Blood Mono';
+	font-weight: 700;
+	src: url('/blood/openmono-bold.woff2') format('woff2');
+	font-display: swap;
+}
+html:has(.blood) {
+	background: #090909;
+	scroll-behavior: smooth;
+	scrollbar-color: #7d1a2a #090909;
+}
+body:has(.blood) {
+	background: #090909;
+	overflow-x: clip;
+}
+.blood {
+	position: relative;
+	font-family: 'Blood Mono', ui-monospace, Menlo, monospace;
+	font-size: 1rem;
+	line-height: 1.6;
+	color: #d8d8d8;
+	cursor:
+		url('/blood/drop.svg') 12 2,
+		auto;
+}
+.blood ::selection {
+	background: #dc1f3a;
+	color: #fff;
+}
+.blood :is(a, button, input):focus-visible,
+.blood canvas:focus-visible {
+	outline: 2px solid #f46876;
+	outline-offset: 3px;
+}
+.blood h2 {
+	font-family: 'Blood Heavy', Impact, sans-serif;
+	font-size: clamp(2.6rem, 7.5vw, 6.5rem);
+	line-height: 1.02;
+	text-transform: uppercase;
+	color: #f0f0f0;
+	text-wrap: balance;
+}
+.blood .key {
+	border: 1px solid #dc1f3a;
+	padding: 0.8rem 1.3rem;
+	font-weight: 700;
+	color: #fff;
+	cursor: pointer;
+	transition:
+		background 0.15s,
+		color 0.15s;
+}
+.blood .key:hover {
+	background: #dc1f3a;
+}
+@media (prefers-reduced-motion: reduce) {
+	html:has(.blood) {
+		scroll-behavior: auto;
+	}
+}
