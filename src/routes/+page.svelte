@@ -219,6 +219,19 @@
 
 			<div class="mt-4 grid grid-cols-2 gap-2">
 				<a
+					href="/blood-os"
+					data-umami-event="open-blood-os"
+					data-umami-event-from="sidebar"
+					class="group col-span-2 rounded-lg border border-red-500/20 bg-red-500/5 px-3 py-2.5 transition-colors hover:border-red-400/40 hover:bg-red-500/10"
+				>
+					<span class="flex items-center gap-1 text-sm font-medium text-red-300"
+						>Blood OS <span aria-hidden="true" class="text-red-400/60">↗</span></span
+					>
+					<span class="mt-0.5 block text-xs text-zinc-500 group-hover:text-zinc-400"
+						>An operating system from scratch, live in the page</span
+					>
+				</a>
+				<a
 					href="https://ferjani.dev/dojo/"
 					data-umami-event="open-dojo"
 					class="group rounded-lg border border-emerald-500/20 bg-emerald-500/5 px-3 py-2.5 transition-colors hover:border-emerald-400/40 hover:bg-emerald-500/10"
